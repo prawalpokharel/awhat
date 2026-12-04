@@ -119,3 +119,10 @@ The "What it understands" table and the "Limits" list in the README.
 2. Keep the change focused, with tests in the same pull request.
 3. Run the tests and the linter, and include the results.
 4. Say what you verified against a real account. "Not verified against AWS" is an acceptable answer, and reviewers need to know it.
+
+## Releasing (maintainers)
+
+1. Change `__version__` in `src/awhat/__init__.py` and merge it to `main`.
+2. Publish a GitHub release whose tag is `v` plus that version, for example `v0.1.1`.
+
+The `publish` workflow then builds the package and uploads it to PyPI. It uses PyPI's trusted publishing, so no token is stored in the repository, and it refuses to run if the tag and the version disagree. A PyPI version number can never be reused, so check the version before publishing the release.
