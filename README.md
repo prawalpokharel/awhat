@@ -1,6 +1,7 @@
 # awhat
 
 [![tests](https://github.com/prawalpokharel/awhat/actions/workflows/tests.yml/badge.svg)](https://github.com/prawalpokharel/awhat/actions/workflows/tests.yml)
+[![PyPI](https://img.shields.io/pypi/v/awhat.svg)](https://pypi.org/project/awhat/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](pyproject.toml)
 
@@ -37,24 +38,27 @@ awhat does each in one command. For a resource ID or ARN in a region you already
 
 ## Install
 
-Requires Python 3.9 or newer and git. awhat is not on PyPI yet, so install it from GitHub.
+Requires Python 3.9 or newer.
 
 With [pipx](https://pipx.pypa.io), which puts the `awhat` command on your PATH:
 
 ```bash
-pipx install git+https://github.com/prawalpokharel/awhat
+pipx install awhat
 ```
 
-Or in a virtual environment:
+Or with pip, in a virtual environment:
 
 ```bash
 python3 -m venv .venv
-.venv/bin/python -m pip install --upgrade pip
-.venv/bin/python -m pip install git+https://github.com/prawalpokharel/awhat
+.venv/bin/python -m pip install awhat
 .venv/bin/awhat --version
 ```
 
-The `--upgrade pip` step is there because the pip bundled with macOS is several years old.
+To try the latest unreleased code, install from GitHub instead:
+
+```bash
+pipx install git+https://github.com/prawalpokharel/awhat
+```
 
 ## Use
 
